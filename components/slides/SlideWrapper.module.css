@@ -1,0 +1,22 @@
+.slideContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.slideContent {
+  width: 100%;
+  max-width: 1200px;
+  height: 100%;
+  max-height: 700px;
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+  overflow: hidden;
+}
